@@ -2,6 +2,6 @@
 
 ## 2026-12-16
 
-- Launched the `atlas-pad` GitHub Organization for Atlas rolling open-source ecosystem.
+- Launched the `atlas-pad` GitHub Organization for AtlasPad rolling open-source ecosystem.
 - Published `atlas-pad/.github` and `atlas-pad/community` with bilingual (English / 简体中文) documentation.
 - Transferred `atlas-pad/codex-shell` into the organization as the first standalone open-source library.

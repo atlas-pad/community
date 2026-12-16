@@ -6,7 +6,7 @@
 
 ## English
 
-Atlas is moving into open source in clean, decoupled phases:
+AtlasPad is moving into open source in clean, decoupled phases:
 
 - **P0 — Organization & Community Hub (Done)**
   - `atlas-pad/.github`: Bilingual organization profile and shared issue/PR templates
@@ -19,13 +19,13 @@ Atlas is moving into open source in clean, decoupled phases:
   - `atlas-pad/canvas-dsl`: Canvas Composer SVG DSL specification, schema, and validator
   - `atlas-pad/app-sdk`: External App widget runtime contract and starter examples
 - **P3 — Core Application (Planned)**
-  - `atlas-pad/atlas`: Clean, audited open-source release of the Atlas application under a permissive license (Apache-2.0 / MIT)
+  - `atlas-pad/atlas`: Clean, audited open-source release of the AtlasPad application under a permissive license (Apache-2.0 / MIT)
 
 ---
 
 ## 简体中文
 
-Atlas 采用按模块解耦、分阶段发布的渐进式开源路线：
+AtlasPad 采用按模块解耦、分阶段发布的渐进式开源路线：
 
 - **P0 — 组织门面与社区中心（已完成）**
   - `atlas-pad/.github`：中英双语组织主页与通用 Issue / PR 模板

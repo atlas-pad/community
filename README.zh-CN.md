@@ -1,8 +1,8 @@
-# Atlas 社区中心
+# AtlasPad 社区中心
 
 [English](./README.md) | **简体中文**
 
-欢迎来到 **Atlas（给人的 Live 草稿纸）** 的公开社区与反馈中心。
+欢迎来到 **AtlasPad（与 Agent 协作的 Live 草稿纸）** 的公开社区与反馈中心。
 
 - **产品首页与交互演示**：[atlas.kagura-agent.com](https://atlas.kagura-agent.com)
 - **模板市场（Marketplace）**：[atlas.kagura-agent.com/marketplace](https://atlas.kagura-agent.com/marketplace)
@@ -10,14 +10,14 @@
 
 ## 这个仓库用来做什么
 
-- **[Discussions（晒草稿纸 & 安装排错）](https://github.com/atlas-pad/community/discussions)**：晒出你的公开只读 Live 草稿纸链接、交流 Agent 工作流、或提交本地与 MCP 安装排错问题（中英文均可）。
+- **[Discussions（安装排错 & 交流讨论）](https://github.com/atlas-pad/community/discussions)**：提交本地与 MCP 安装排错问题、交流 Agent 协作工作流或分享使用反馈（中英文均可）。
 - **[Issues & 模板许愿池](https://github.com/atlas-pad/community/issues/new/choose)**：报告 Bug、提功能建议，或许愿一张你最常用的「印好格子的活草稿纸」模板。
 - **[Roadmap](./ROADMAP.md)**：渐进式开源路线图与近期里程碑。
 - **[Changelog](./CHANGELOG.md)**：产品与开源生态的关键更新记录。
 
 ## 精选 Live 草稿纸模板
 
-所有模板均直接在 **[Atlas Marketplace](https://atlas.kagura-agent.com/marketplace)** 维护，支持先看真实完成的示例快照，再一键创建自己的可编辑白板：
+所有模板均直接在 **[AtlasPad Marketplace](https://atlas.kagura-agent.com/marketplace)** 维护，支持先看真实完成的示例快照，再一键创建自己的可编辑白板：
 
 - **[UI 配色体系拆解](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ab7e818af-e713-470a-8697-893919288bf6)** — 5 维客观配色审计与 WCAG 对比度实测，附带多套真实产品拆解与改造前后复测。
 - **[UX 分析](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ab20c2558-5e80-4bc0-bb91-f82e9bd085c2)** — 在实拍页面截图上直接锚定区域决策评论，追踪已采纳改动并留存改后复验截图。
@@ -26,7 +26,7 @@
 
 ## 渐进式开源进度
 
-我们正在按模块边界逐步整理并开源 Atlas：
+我们正在按模块边界逐步整理并开源 AtlasPad：
 
 1. **P0 — 组织门面与社区**（`atlas-pad/.github`、`atlas-pad/community`）— 已上线
 2. **P1 — 生态与引流组件**（`atlas-pad/codex-shell` 已上线；`atlas-pad/skills` 准备中）
