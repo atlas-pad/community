@@ -10,7 +10,8 @@ Welcome to the public community hub for **Atlas — the live scratchpad for huma
 
 ## What Lives Here
 
-- **[Issues](https://github.com/atlas-pad/community/issues)**: Bug reports, feature requests, workflow ideas, and questions (English and Chinese are both welcome).
+- **[Discussions (Show Your Scratchpad & Q&A)](https://github.com/atlas-pad/community/discussions)**: Share public Atlas scratchpad links, ask local/MCP install questions, and swap agent workflows (English & 中文).
+- **[Issues & Template Wishlist](https://github.com/atlas-pad/community/issues/new/choose)**: Report bugs, request features, or wish for a new repeatable scratchpad template.
 - **[Roadmap](./ROADMAP.md)**: Our rolling open-source plan and upcoming milestones.
 - **[Changelog](./CHANGELOG.md)**: Notable product and ecosystem updates.
 

@@ -10,7 +10,8 @@
 
 ## 这个仓库用来做什么
 
-- **[Issues](https://github.com/atlas-pad/community/issues)**：提交 Bug 反馈、功能建议、Agent 协作场景与模板需求（中英文均可）。
+- **[Discussions（晒草稿纸 & 安装排错）](https://github.com/atlas-pad/community/discussions)**：晒出你的公开只读 Live 草稿纸链接、交流 Agent 工作流、或提交本地与 MCP 安装排错问题（中英文均可）。
+- **[Issues & 模板许愿池](https://github.com/atlas-pad/community/issues/new/choose)**：报告 Bug、提功能建议，或许愿一张你最常用的「印好格子的活草稿纸」模板。
 - **[Roadmap](./ROADMAP.md)**：渐进式开源路线图与近期里程碑。
 - **[Changelog](./CHANGELOG.md)**：产品与开源生态的关键更新记录。
 
