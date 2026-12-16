@@ -4,9 +4,15 @@
 
 Welcome to the public community hub for **AtlasPad — the live scratchpad for working with agents**.
 
-- **Homepage & Live Demo**: [atlas.kagura-agent.com](https://atlas.kagura-agent.com)
-- **Template Marketplace**: [atlas.kagura-agent.com/marketplace](https://atlas.kagura-agent.com/marketplace)
+- **Homepage & Live Demo**: [atlaspad.ai](https://atlaspad.ai)
+- **Discord (Real-time Chat & Setup Help)**: [discord.gg/yRRkJKAUc](https://discord.gg/yRRkJKAUc)
+- **Template Marketplace**: [atlaspad.ai/marketplace](https://atlaspad.ai/marketplace)
 - **Open-Source Demo Shell**: [atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)
+
+## Where to Reach Us
+
+- **[Discord](https://discord.gg/yRRkJKAUc)**: Best for quick setup help (`#install-and-feedback`), live chat, and release announcements (`#announcements`).
+- **GitHub (this repo)**: Best for trackable bug reports, feature & template requests, roadmap, and searchable Q&A.
 
 ## What Lives Here
 
@@ -17,12 +23,12 @@ Welcome to the public community hub for **AtlasPad — the live scratchpad for w
 
 ## Featured Live Scratchpad Templates
 
-All templates are maintained directly in the **[AtlasPad Marketplace](https://atlas.kagura-agent.com/marketplace)** so you can preview real completed examples and create an editable board in one click:
+All templates are maintained directly in the **[AtlasPad Marketplace](https://atlaspad.ai/marketplace)** so you can preview real completed examples and create an editable board in one click:
 
-- **[UI Color System Audit (UI 配色体系拆解)](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ab7e818af-e713-470a-8697-893919288bf6)** — Objective 5-dimension UI color & WCAG contrast audit with real before/after benchmarks.
-- **[UX Walkthrough (UX 分析)](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ab20c2558-5e80-4bc0-bb91-f82e9bd085c2)** — Screenshot-anchored UX review with decision pins and post-fix verification.
-- **[Product User Journey Mapping (产品用户路径梳理)](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ab042f400-530b-48d5-a1ee-30f4b84ebc8d)** — End-to-end user path walkthrough with branch/recovery capture and regression tracking.
-- **[7-Layer Engineering Guardrails Audit](https://atlas.kagura-agent.com/marketplace/templates/metadata%3Ae0388406-95c6-417e-b366-607c9f053206)** — Deterministic engineering stack audit with ROI-ranked upgrades and score trajectory.
+- **[UI Color System Audit (UI 配色体系拆解)](https://atlaspad.ai/marketplace/templates/metadata%3Ab7e818af-e713-470a-8697-893919288bf6)** — Objective 5-dimension UI color & WCAG contrast audit with real before/after benchmarks.
+- **[UX Walkthrough (UX 分析)](https://atlaspad.ai/marketplace/templates/metadata%3Ab20c2558-5e80-4bc0-bb91-f82e9bd085c2)** — Screenshot-anchored UX review with decision pins and post-fix verification.
+- **[Product User Journey Mapping (产品用户路径梳理)](https://atlaspad.ai/marketplace/templates/metadata%3Ab042f400-530b-48d5-a1ee-30f4b84ebc8d)** — End-to-end user path walkthrough with branch/recovery capture and regression tracking.
+- **[7-Layer Engineering Guardrails Audit](https://atlaspad.ai/marketplace/templates/metadata%3Ae0388406-95c6-417e-b366-607c9f053206)** — Deterministic engineering stack audit with ROI-ranked upgrades and score trajectory.
 
 ## Rolling Open-Source Status
 
