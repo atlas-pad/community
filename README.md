@@ -2,7 +2,7 @@
 
 **English** | [简体中文](./README.zh-CN.md)
 
-Welcome to the public community hub for **AtlasPad — a scratchpad next to your AI**.
+Welcome to the public community hub for **AtlasPad — a shared scratchpad for you and your AI**.
 
 > *AI might not need a scratchpad, but I do.*
 
