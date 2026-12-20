@@ -12,6 +12,52 @@ Welcome to the public community hub for **AtlasPad — a shared scratchpad for y
 - **DeepSeek Harness Plugin**: [atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin)
 - **Open-Source Demo Shell**: [atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)
 
+## Connect via MCP
+
+AtlasPad is a local-first and cloud-optional **MCP Server + MCP App** (`ui://atlas/board-view`) that gives Codex, Antigravity, DeepSeek Harness (`dsh`), WorkBuddy, and any MCP-compatible agent a shared live whiteboard.
+
+### Option 1: Local-First (Zero Account)
+
+Run the one-line setup to install the local engine, MCP server, and `$atlas` skill:
+
+```bash
+npx -y atlaspad@latest setup
+```
+
+Or register it directly as a stdio MCP server in your MCP client config:
+
+```json
+{
+  "mcpServers": {
+    "atlas": {
+      "command": "npx",
+      "args": ["-y", "atlaspad@latest", "mcp"]
+    }
+  }
+}
+```
+
+### Option 2: Hosted Cloud MCP (Standard OAuth)
+
+```json
+{
+  "mcpServers": {
+    "atlas": {
+      "type": "http",
+      "url": "https://atlaspad.ai/mcp"
+    }
+  }
+}
+```
+
+### Core MCP Tools & Resources
+
+- **Boards & MCP App**: `board_create`, `board_create_from_template`, `atlas_open_board` (renders `ui://atlas/board-view` in the host side panel)
+- **Canvas Authoring (SVG DSL)**: `canvas_search`, `canvas_read_as_svg`, `canvas_create_from_svg`, `canvas_update_from_svg` (frames, Mermaid diagrams, tables/kanban/timelines, rich docs, HTML prototypes, slide decks)
+- **Decision-First Comments**: `comment_create` (interactive option cards anchored on widgets, table rows, or image areas), `comment_list_comments`, `comment_reply`, `comment_update`
+- **Visual Evidence & Charts**: `image_get_upload_url`, `image_create`, `component_write_chart`, `component_query_table`
+- **Flows & Live Walkthroughs**: `flow_read`, `flow_prepare`, `flow_submit`, `stage_focus`, `stage_annotate`
+
 ## Where to Reach Us
 
 - **[Discord](https://discord.gg/yRRkJKAUc)**: Best for quick setup help (`#install-and-feedback`), live chat, and release announcements (`#announcements`).

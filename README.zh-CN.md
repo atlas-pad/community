@@ -12,6 +12,52 @@
 - **DeepSeek Harness 插件**：[atlas-pad/dsh-plugin](https://github.com/atlas-pad/dsh-plugin)
 - **开源交互演示壳**：[atlas-pad/codex-shell](https://github.com/atlas-pad/codex-shell)
 
+## 通过 MCP 接入 AtlasPad
+
+AtlasPad 提供本地优先（也支持云端 OAuth）的 **MCP Server 与 MCP App**（`ui://atlas/board-view`），原生支持 Codex、Antigravity、DeepSeek Harness（`dsh`）、WorkBuddy 及任意 MCP 兼容 Agent。
+
+### 方式一：本地优先（零账号门槛）
+
+一行命令安装本地引擎、MCP Server 与 `$atlas` Skill：
+
+```bash
+npx -y atlaspad@latest setup
+```
+
+或在 MCP 客户端配置中直接注册 stdio MCP Server：
+
+```json
+{
+  "mcpServers": {
+    "atlas": {
+      "command": "npx",
+      "args": ["-y", "atlaspad@latest", "mcp"]
+    }
+  }
+}
+```
+
+### 方式二：线上云端 MCP（标准 OAuth）
+
+```json
+{
+  "mcpServers": {
+    "atlas": {
+      "type": "http",
+      "url": "https://atlaspad.ai/mcp"
+    }
+  }
+}
+```
+
+### 核心 MCP 工具与资源
+
+- **白板与侧边栏 MCP App**：`board_create`、`board_create_from_template`、`atlas_open_board`（在宿主侧边栏拉起 `ui://atlas/board-view`）
+- **画布编排（Canvas Composer SVG DSL）**：`canvas_search`、`canvas_read_as_svg`、`canvas_create_from_svg`、`canvas_update_from_svg`（支持 Frame、Mermaid 图、表格/看板/时间线、富文本文档、HTML 原型与 Slides）
+- **围绕决策的评论系统**：`comment_create`（直接挂在组件、表格行或截图区域上的交互选项卡片）、`comment_list_comments`、`comment_reply`、`comment_update`
+- **截图留证与实时图表**：`image_get_upload_url`、`image_create`、`component_write_chart`、`component_query_table`
+- **可复用 Flow 与画布讲解**：`flow_read`、`flow_prepare`、`flow_submit`、`stage_focus`、`stage_annotate`
+
 ## Discord 与 GitHub 分工
 
 - **[Discord 社区](https://discord.gg/yRRkJKAUc)**：适合**即时互动**——本地/MCP 安装求助（`#install-and-feedback`）、日常交流与版本公告（`#announcements`）。
